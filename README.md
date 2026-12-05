@@ -19,5 +19,4 @@
 
 ## Domen
 
-Asosiy domen: `dorimed.uz` (ahost.uz, NS rdns1-3.ahost.uz). Eski `farhodfarm.uz` alohida
-`farhodfarm-redirect` repo orqali `dorimed.uz` ga yo‘naltiriladi.
+Domen: `dorimed.uz` (ahost.uz, NS rdns1-3.ahost.uz).
