@@ -6,7 +6,7 @@
 <title>Hujjatlar — DORIMED</title>
 <meta name="description" content="&quot;DILMUROD AZAMAT IQBOLI&quot; XK dorixonasining rasmiy hujjatlari: litsenziya, GPP sertifikati, guvohnoma va ijara shartnomasi.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0E6A4E">
+<meta name="theme-color" content="#0B4AA2">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uz_UZ">
 <meta property="og:site_name" content="DORIMED">
@@ -40,46 +40,51 @@
 
   :root {
     color-scheme: light dark;
-    --background: #F3F5F1;
-    --foreground: #14211C;
+    /* palette taken from the DORIMED logo: blue #003C90, orange #F05A0A */
+    --background: #F3F6FB;
+    --foreground: #0F1B2E;
     --card: #FFFFFF;
-    --card-foreground: #14211C;
-    --primary: #0E6A4E;
-    --primary-hover: #0B583F;
+    --card-foreground: #0F1B2E;
+    --primary: #0B4AA2;
+    --primary-hover: #083A82;
     --on-primary: #FFFFFF;
-    --secondary: #E3ECE7;
-    --secondary-hover: #D3E2DA;
-    --on-secondary: #0D3D2E;
-    --accent: #A8822E;
-    --muted: #EAEFEB;
-    --muted-foreground: #4B5B54;
-    --border: #D6DFDA;
-    --ring: #1F8F6B;
+    --secondary: #E5ECF7;
+    --secondary-hover: #D4E0F2;
+    --on-secondary: #0A2F6B;
+    --accent: #F05A0A;
+    --accent-text: #C2440A;
+    --muted: #EAF0F8;
+    --muted-foreground: #4A5871;
+    --border: #D5DEEB;
+    --ring: #2E6FD6;
     --paper: #FFFFFF;
-    --backdrop: rgba(8, 14, 12, .74);
-    --shadow-sm: 0 1px 2px rgba(20, 33, 28, .06);
-    --shadow-md: 0 1px 2px rgba(20, 33, 28, .05), 0 12px 28px -14px rgba(20, 33, 28, .22);
+    --backdrop: rgba(6, 12, 24, .74);
+    --pattern: rgba(11, 74, 162, .07);
+    --shadow-sm: 0 1px 2px rgba(15, 27, 46, .06);
+    --shadow-md: 0 1px 2px rgba(15, 27, 46, .05), 0 12px 28px -14px rgba(15, 27, 46, .24);
     --radius: 16px;
     --radius-sm: 10px;
     --ease: cubic-bezier(.2, .7, .2, 1);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --background: #0E1613;
-      --foreground: #E6EEEA;
-      --card: #15201C;
-      --card-foreground: #E6EEEA;
-      --primary: #3DB78C;
-      --primary-hover: #52C79C;
-      --on-primary: #05241A;
-      --secondary: #1F2E28;
-      --secondary-hover: #283B33;
-      --on-secondary: #CFE7DC;
-      --accent: #D6B35C;
-      --muted: #1A2722;
-      --muted-foreground: #9DB0A8;
-      --border: #26352F;
-      --ring: #5FD1A7;
+      --background: #0B1322;
+      --foreground: #E7EDF7;
+      --card: #111B2E;
+      --card-foreground: #E7EDF7;
+      --primary: #5C9CF2;
+      --primary-hover: #78AEF5;
+      --on-primary: #061430;
+      --secondary: #1A2740;
+      --secondary-hover: #233350;
+      --on-secondary: #D2E2F8;
+      --accent: #FF7A2E;
+      --accent-text: #FF8A45;
+      --muted: #141F34;
+      --muted-foreground: #9DAEC6;
+      --border: #213049;
+      --ring: #82B4FF;
+      --pattern: rgba(92, 156, 242, .07);
       --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3);
       --shadow-md: 0 1px 2px rgba(0, 0, 0, .3), 0 14px 30px -16px rgba(0, 0, 0, .6);
     }
@@ -118,19 +123,18 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background-image: repeating-radial-gradient(circle at 92% -10%, transparent 0 13px, rgba(14, 106, 78, .075) 13px 14px);
+    background-image: repeating-radial-gradient(circle at 92% -10%, transparent 0 13px, var(--pattern) 13px 14px);
     -webkit-mask-image: linear-gradient(to bottom, #000 25%, transparent 95%);
             mask-image: linear-gradient(to bottom, #000 25%, transparent 95%);
     pointer-events: none;
   }
-  @media (prefers-color-scheme: dark) {
-    .hero::before { background-image: repeating-radial-gradient(circle at 92% -10%, transparent 0 13px, rgba(61, 183, 140, .07) 13px 14px); }
-  }
   @media (min-width: 768px) { .hero { padding: 64px 0 48px; } }
   .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
-  .logo { width: 56px; height: 56px; flex: none; filter: drop-shadow(0 2px 4px rgba(20, 33, 28, .18)); }
+  .logo { width: 56px; height: 56px; flex: none; filter: drop-shadow(0 2px 4px rgba(15, 27, 46, .2)); }
   @media (min-width: 768px) { .logo { width: 64px; height: 64px; } }
   .brand-name { font-weight: 700; font-size: 1.125rem; letter-spacing: .02em; line-height: 1.2; }
+  .brand-name .b1 { color: var(--primary); }
+  .brand-name .b2 { color: var(--accent-text); }
   .brand-sub { font-size: .8125rem; color: var(--muted-foreground); line-height: 1.3; }
   .hero h1 {
     margin: 0 0 12px;
@@ -139,7 +143,7 @@
     letter-spacing: -.025em;
     font-weight: 700;
   }
-  .hero h1 em { font-style: normal; color: var(--primary); }
+  .hero h1 em { font-style: normal; color: var(--accent-text); }
   .lede { margin: 0; max-width: 60ch; color: var(--muted-foreground); font-size: clamp(1rem, .95rem + .25vw, 1.125rem); }
 
   /* ---------- Document grid ---------- */
@@ -215,7 +219,7 @@
     font-size: .75rem;
     font-weight: 600;
     border-radius: 999px;
-    background: rgba(20, 33, 28, .82);
+    background: rgba(15, 27, 46, .85);
     color: #fff;
     font-variant-numeric: tabular-nums;
   }
@@ -402,7 +406,7 @@
     <div class="brand">
       <img class="logo" src="img/logo.webp" width="64" height="64" alt="" decoding="async">
       <div>
-        <div class="brand-name">DORIMED</div>
+        <div class="brand-name"><span class="b1">DORI</span><span class="b2">MED</span></div>
         <div class="brand-sub">"DILMUROD AZAMAT IQBOLI" XK · Dorixona</div>
       </div>
     </div>
